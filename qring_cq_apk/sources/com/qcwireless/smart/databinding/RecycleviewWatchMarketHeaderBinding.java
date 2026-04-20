@@ -1,0 +1,53 @@
+package com.qcwireless.smart.databinding;
+
+import android.view.LayoutInflater;
+import android.view.View;
+import android.view.ViewGroup;
+import androidx.annotation.NonNull;
+import androidx.annotation.Nullable;
+import androidx.constraintlayout.widget.ConstraintLayout;
+import androidx.recyclerview.widget.RecyclerView;
+import androidx.viewbinding.ViewBinding;
+import androidx.viewbinding.ViewBindings;
+import com.qcwireless.smart.R;
+
+/* JADX INFO: loaded from: classes4.dex */
+public final class RecycleviewWatchMarketHeaderBinding implements ViewBinding {
+    public final ConstraintLayout a;
+    public final RecyclerView b;
+
+    private RecycleviewWatchMarketHeaderBinding(@NonNull ConstraintLayout constraintLayout, @NonNull RecyclerView recyclerView) {
+        this.a = constraintLayout;
+        this.b = recyclerView;
+    }
+
+    @NonNull
+    public static RecycleviewWatchMarketHeaderBinding bind(@NonNull View view) {
+        int i = R.id.rcv_local_view;
+        RecyclerView recyclerView = (RecyclerView) ViewBindings.findChildViewById(view, i);
+        if (recyclerView != null) {
+            return new RecycleviewWatchMarketHeaderBinding((ConstraintLayout) view, recyclerView);
+        }
+        throw new NullPointerException("Missing required view with ID: ".concat(view.getResources().getResourceName(i)));
+    }
+
+    @NonNull
+    public static RecycleviewWatchMarketHeaderBinding inflate(@NonNull LayoutInflater layoutInflater) {
+        return inflate(layoutInflater, null, false);
+    }
+
+    @NonNull
+    public static RecycleviewWatchMarketHeaderBinding inflate(@NonNull LayoutInflater layoutInflater, @Nullable ViewGroup viewGroup, boolean z) {
+        View viewInflate = layoutInflater.inflate(R.layout.recycleview_watch_market_header, viewGroup, false);
+        if (z) {
+            viewGroup.addView(viewInflate);
+        }
+        return bind(viewInflate);
+    }
+
+    @Override // androidx.viewbinding.ViewBinding
+    @NonNull
+    public ConstraintLayout getRoot() {
+        return this.a;
+    }
+}

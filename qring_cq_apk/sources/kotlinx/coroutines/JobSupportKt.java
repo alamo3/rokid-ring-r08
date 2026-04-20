@@ -1,0 +1,29 @@
+package kotlinx.coroutines;
+
+import kotlin.Metadata;
+import kotlinx.coroutines.internal.Symbol;
+import org.jetbrains.annotations.Nullable;
+
+/* JADX INFO: loaded from: classes5.dex */
+@Metadata(d1 = {"\u0000\u0018\n\u0002\u0010\u0000\n\u0002\b\u0003\n\u0002\u0018\u0002\n\u0002\b\u000b\n\u0002\u0018\u0002\n\u0002\b\u0006\u001a\u0017\u0010\u0001\u001a\u0004\u0018\u00010\u0000*\u0004\u0018\u00010\u0000H\u0000¢\u0006\u0004\b\u0001\u0010\u0002\u001a\u0017\u0010\u0003\u001a\u0004\u0018\u00010\u0000*\u0004\u0018\u00010\u0000H\u0000¢\u0006\u0004\b\u0003\u0010\u0002\"\u0014\u0010\u0007\u001a\u00020\u00048\u0002X\u0082\u0004¢\u0006\u0006\n\u0004\b\u0005\u0010\u0006\"\u0014\u0010\t\u001a\u00020\u00048\u0000X\u0081\u0004¢\u0006\u0006\n\u0004\b\b\u0010\u0006\"\u0014\u0010\u000b\u001a\u00020\u00048\u0002X\u0082\u0004¢\u0006\u0006\n\u0004\b\n\u0010\u0006\"\u0014\u0010\r\u001a\u00020\u00048\u0002X\u0082\u0004¢\u0006\u0006\n\u0004\b\f\u0010\u0006\"\u0014\u0010\u000f\u001a\u00020\u00048\u0002X\u0082\u0004¢\u0006\u0006\n\u0004\b\u000e\u0010\u0006\"\u0014\u0010\u0013\u001a\u00020\u00108\u0002X\u0082\u0004¢\u0006\u0006\n\u0004\b\u0011\u0010\u0012\"\u0014\u0010\u0015\u001a\u00020\u00108\u0002X\u0082\u0004¢\u0006\u0006\n\u0004\b\u0014\u0010\u0012¨\u0006\u0016"}, d2 = {"", "boxIncomplete", "(Ljava/lang/Object;)Ljava/lang/Object;", "unboxState", "Lkotlinx/coroutines/internal/Symbol;", "a", "Lkotlinx/coroutines/internal/Symbol;", "COMPLETING_ALREADY", "b", "COMPLETING_WAITING_CHILDREN", "c", "COMPLETING_RETRY", "d", "TOO_LATE_TO_CANCEL", "e", "SEALED", "Lkotlinx/coroutines/Empty;", "f", "Lkotlinx/coroutines/Empty;", "EMPTY_NEW", "g", "EMPTY_ACTIVE", "kotlinx-coroutines-core"}, k = 2, mv = {2, 0, 0}, xi = 48)
+public final class JobSupportKt {
+    public static final Symbol a = new Symbol("COMPLETING_ALREADY");
+    public static final Symbol b = new Symbol("COMPLETING_WAITING_CHILDREN");
+    public static final Symbol c = new Symbol("COMPLETING_RETRY");
+    public static final Symbol d = new Symbol("TOO_LATE_TO_CANCEL");
+    public static final Symbol e = new Symbol("SEALED");
+    public static final Empty f = new Empty(false);
+    public static final Empty g = new Empty(true);
+
+    @Nullable
+    public static final Object boxIncomplete(@Nullable Object obj) {
+        return obj instanceof Incomplete ? new IncompleteStateBox((Incomplete) obj) : obj;
+    }
+
+    @Nullable
+    public static final Object unboxState(@Nullable Object obj) {
+        Incomplete incomplete;
+        IncompleteStateBox incompleteStateBox = obj instanceof IncompleteStateBox ? (IncompleteStateBox) obj : null;
+        return (incompleteStateBox == null || (incomplete = incompleteStateBox.com.baidu.location.LocationConst.HDYawConst.KEY_HD_YAW_STATE java.lang.String) == null) ? obj : incomplete;
+    }
+}

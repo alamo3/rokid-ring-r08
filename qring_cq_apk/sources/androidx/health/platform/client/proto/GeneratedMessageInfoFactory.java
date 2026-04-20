@@ -1,0 +1,30 @@
+package androidx.health.platform.client.proto;
+
+/* JADX INFO: loaded from: classes2.dex */
+class GeneratedMessageInfoFactory implements MessageInfoFactory {
+    public static final GeneratedMessageInfoFactory a = new GeneratedMessageInfoFactory();
+
+    private GeneratedMessageInfoFactory() {
+    }
+
+    public static GeneratedMessageInfoFactory getInstance() {
+        return a;
+    }
+
+    @Override // androidx.health.platform.client.proto.MessageInfoFactory
+    public boolean isSupported(Class<?> cls) {
+        return GeneratedMessageLite.class.isAssignableFrom(cls);
+    }
+
+    @Override // androidx.health.platform.client.proto.MessageInfoFactory
+    public MessageInfo messageInfoFor(Class<?> cls) {
+        if (!GeneratedMessageLite.class.isAssignableFrom(cls)) {
+            throw new IllegalArgumentException("Unsupported message type: " + cls.getName());
+        }
+        try {
+            return (MessageInfo) GeneratedMessageLite.getDefaultInstance(cls.asSubclass(GeneratedMessageLite.class)).buildMessageInfo();
+        } catch (Exception e) {
+            throw new RuntimeException("Unable to get message info for " + cls.getName(), e);
+        }
+    }
+}

@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:orientation="vertical"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+    <Button
+        android:textSize="25dp"
+        android:textColor="@color/dialog_confirm_text"
+        android:layout_gravity="center_horizontal"
+        android:id="@+id/click_try"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="@string/china_qifit_7"/>
+    <LinearLayout
+        android:orientation="vertical"
+        android:id="@+id/stars_content"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"/>
+</LinearLayout>

@@ -1,0 +1,26 @@
+package com.king.camera.scan.config;
+
+import android.content.Context;
+import androidx.annotation.NonNull;
+import androidx.camera.core.CameraSelector;
+
+/* JADX INFO: loaded from: classes4.dex */
+public final class CameraConfigFactory {
+    private CameraConfigFactory() {
+        throw new AssertionError();
+    }
+
+    public static CameraConfig createDefaultCameraConfig(Context context, final int i) {
+        return new AdaptiveCameraConfig(context) { // from class: com.king.camera.scan.config.CameraConfigFactory.1
+            @Override // com.king.camera.scan.config.AdaptiveCameraConfig, com.king.camera.scan.config.CameraConfig
+            @NonNull
+            public CameraSelector options(@NonNull CameraSelector.Builder builder) {
+                int i2 = i;
+                if (i2 != -1) {
+                    builder.requireLensFacing(i2);
+                }
+                return super.options(builder);
+            }
+        };
+    }
+}

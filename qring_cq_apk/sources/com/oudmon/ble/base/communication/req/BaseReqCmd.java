@@ -1,0 +1,33 @@
+package com.oudmon.ble.base.communication.req;
+
+import com.oudmon.ble.base.communication.Constants;
+
+/* JADX INFO: loaded from: classes4.dex */
+public abstract class BaseReqCmd {
+    public byte a;
+
+    public BaseReqCmd(byte b) {
+        this.a = b;
+    }
+
+    private void addCRC(byte[] bArr) {
+        int i = 0;
+        for (int i2 = 0; i2 < bArr.length - 1; i2++) {
+            i += bArr[i2];
+        }
+        bArr[bArr.length - 1] = (byte) (i & 255);
+    }
+
+    public byte[] getData() {
+        byte[] bArr = new byte[Constants.l];
+        bArr[0] = this.a;
+        byte[] subData = getSubData();
+        if (subData != null) {
+            System.arraycopy(subData, 0, bArr, 1, subData.length);
+        }
+        addCRC(bArr);
+        return bArr;
+    }
+
+    public abstract byte[] getSubData();
+}

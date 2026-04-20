@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:background="@drawable/bg_rect_corner_dialog"
+    android:paddingBottom="@dimen/qc_dp_10"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_marginLeft="@dimen/qc_dp_5"
+    android:layout_marginRight="@dimen/qc_dp_5"
+    android:minHeight="440dp">
+    <com.qcwireless.smart.ui.base.view.QDateMonthSwitchPubuView
+        android:id="@+id/qc_dialog_date_change"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="@dimen/qc_dp_10"
+        app:layout_constraintTop_toTopOf="parent"/>
+    <com.haibin.calendarview.CalendarLayout
+        android:orientation="vertical"
+        android:id="@+id/calendarLayout"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        app:calendar_content_view_id="@+id/recyclerView"
+        app:layout_constraintTop_toBottomOf="@+id/qc_dialog_date_change">
+        <com.haibin.calendarview.CalendarView
+            android:id="@+id/calendarView"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:layout_marginTop="@dimen/qc_dp_10"
+            android:layout_marginBottom="@dimen/qc_dp_10"
+            app:current_month_text_color="@color/menstruation_common_1"
+            app:max_year="2050"
+            app:min_year="2015"
+            app:month_view="com.qcwireless.smart.ui.base.view.SimpleSleepWeekSelectMonthView"
+            app:month_view_auto_select_day="last_select_day_ignore_current"
+            app:month_view_show_mode="mode_only_current"
+            app:other_month_text_color="@color/menstruation_text_1"
+            app:scheme_text=""
+            app:scheme_text_color="@color/menstruation_common_1"
+            app:scheme_theme_color="#128c4b"
+            app:week_bar_view="com.qcwireless.smart.ui.base.view.menstrustion.QWeekBar"
+            app:year_view_day_text_color="@color/menstruation_common_1"
+            app:year_view_day_text_size="8sp"
+            app:year_view_month_text_color="@color/q_view_common_4"
+            app:year_view_month_text_size="20sp"
+            app:year_view_scheme_color="@color/menstruation_show_8"/>
+    </com.haibin.calendarview.CalendarLayout>
+</androidx.constraintlayout.widget.ConstraintLayout>

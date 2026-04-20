@@ -1,0 +1,20 @@
+package com.airbnb.lottie.value;
+
+import com.airbnb.lottie.utils.MiscUtils;
+
+/* JADX INFO: loaded from: classes2.dex */
+public class LottieRelativeIntegerValueCallback extends LottieValueCallback<Integer> {
+    public Integer getOffset(LottieFrameInfo<Integer> lottieFrameInfo) {
+        Object obj = this.c;
+        if (obj != null) {
+            return (Integer) obj;
+        }
+        throw new IllegalArgumentException("You must provide a static value in the constructor , call setValue, or override getValue.");
+    }
+
+    /* JADX WARN: Can't rename method to resolve collision */
+    @Override // com.airbnb.lottie.value.LottieValueCallback
+    public Integer getValue(LottieFrameInfo<Integer> lottieFrameInfo) {
+        return Integer.valueOf(MiscUtils.lerp(lottieFrameInfo.getStartValue().intValue(), lottieFrameInfo.getEndValue().intValue(), lottieFrameInfo.getInterpolatedKeyframeProgress()) + getOffset(lottieFrameInfo).intValue());
+    }
+}

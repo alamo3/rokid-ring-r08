@@ -1,0 +1,49 @@
+package com.squareup.picasso;
+
+import android.graphics.Bitmap;
+
+/* JADX INFO: loaded from: classes4.dex */
+public interface Cache {
+
+    /* JADX INFO: renamed from: com.squareup.picasso.Cache$1, reason: invalid class name */
+    public static class AnonymousClass1 implements Cache {
+        @Override // com.squareup.picasso.Cache
+        public void clear() {
+        }
+
+        @Override // com.squareup.picasso.Cache
+        public void clearKeyUri(String str) {
+        }
+
+        @Override // com.squareup.picasso.Cache
+        public Bitmap get(String str) {
+            return null;
+        }
+
+        @Override // com.squareup.picasso.Cache
+        public int maxSize() {
+            return 0;
+        }
+
+        @Override // com.squareup.picasso.Cache
+        public void set(String str, Bitmap bitmap) {
+        }
+
+        @Override // com.squareup.picasso.Cache
+        public int size() {
+            return 0;
+        }
+    }
+
+    void clear();
+
+    void clearKeyUri(String str);
+
+    Bitmap get(String str);
+
+    int maxSize();
+
+    void set(String str, Bitmap bitmap);
+
+    int size();
+}

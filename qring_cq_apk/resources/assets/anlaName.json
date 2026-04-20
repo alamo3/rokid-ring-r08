@@ -1,0 +1,596 @@
+[
+  {
+    "index": "1",
+    "arabic": "الرَّحْمَنُ",
+    "chinese": "至仁的",
+    "englishName": "The Most Gracious"
+  },
+  {
+    "index": "2",
+    "arabic": "الرَّحِيمُ",
+    "chinese": "至慈的",
+    "englishName": "The Most Merciful"
+  },
+  {
+    "index": "3",
+    "arabic": "المَلِكُ",
+    "chinese": "君王",
+    "englishName": "The King"
+  },
+  {
+    "index": "4",
+    "arabic": "القُدُّوسُ",
+    "chinese": "神圣的",
+    "englishName": "The Holy"
+  },
+  {
+    "index": "5",
+    "arabic": "السَّلاَمُ",
+    "chinese": "和平的",
+    "englishName": "The Source of Peace"
+  },
+  {
+    "index": "6",
+    "arabic": "المُؤْمِنُ",
+    "chinese": "赐安宁的",
+    "englishName": "The Guardian of Faith"
+  },
+  {
+    "index": "7",
+    "arabic": "المُهَيْمِنُ",
+    "chinese": "监护者",
+    "englishName": "The Protector"
+  },
+  {
+    "index": "8",
+    "arabic": "العَزِيزُ",
+    "chinese": "万能的",
+    "englishName": "The Almighty"
+  },
+  {
+    "index": "9",
+    "arabic": "الجَبَّارُ",
+    "chinese": "强大的",
+    "englishName": "The Compeller"
+  },
+  {
+    "index": "10",
+    "arabic": "المُتَكَبِّرُ",
+    "chinese": "至尊的",
+    "englishName": "The Supreme"
+  },
+  {
+    "index": "11",
+    "arabic": "الخَالِقُ",
+    "chinese": "创造者",
+    "englishName": "The Creator"
+  },
+  {
+    "index": "12",
+    "arabic": "البَارِئُ",
+    "chinese": "造化者",
+    "englishName": "The Originator"
+  },
+  {
+    "index": "13",
+    "arabic": "المُصَوِّرُ",
+    "chinese": "赋予形态者",
+    "englishName": "The Fashioner"
+  },
+  {
+    "index": "14",
+    "arabic": "الغَفَّارُ",
+    "chinese": "宽恕者",
+    "englishName": "The Forgiver"
+  },
+  {
+    "index": "15",
+    "arabic": "القَهَّارُ",
+    "chinese": "征服者",
+    "englishName": "The Subduer"
+  },
+  {
+    "index": "16",
+    "arabic": "الوَهَّابُ",
+    "chinese": "赐予者",
+    "englishName": "The Bestower"
+  },
+  {
+    "index": "17",
+    "arabic": "الرَّزَّاقُ",
+    "chinese": "供给者",
+    "englishName": "The Provider"
+  },
+  {
+    "index": "18",
+    "arabic": "الفَتَّاحُ",
+    "chinese": "开启者",
+    "englishName": "The Opener"
+  },
+  {
+    "index": "19",
+    "arabic": "العَلِيمُ",
+    "chinese": "全知的",
+    "englishName": "The All-Knowing"
+  },
+  {
+    "index": "20",
+    "arabic": "القَابِضُ",
+    "chinese": "收敛者",
+    "englishName": "The Constrictor"
+  },
+  {
+    "index": "21",
+    "arabic": "البَاسِطُ",
+    "chinese": "舒展者",
+    "englishName": "The Expander"
+  },
+  {
+    "index": "22",
+    "arabic": "الخَافِضُ",
+    "chinese": "贬抑者",
+    "englishName": "The Abaser"
+  },
+  {
+    "index": "23",
+    "arabic": "الرَّافِعُ",
+    "chinese": "擢升者",
+    "englishName": "The Exalter"
+  },
+  {
+    "index": "24",
+    "arabic": "المُعِزُّ",
+    "chinese": "赐荣誉者",
+    "englishName": "The Honorer"
+  },
+  {
+    "index": "25",
+    "arabic": "المُذِلُّ",
+    "chinese": "使人屈辱者",
+    "englishName": "The Humiliator"
+  },
+  {
+    "index": "26",
+    "arabic": "السَّمِيعُ",
+    "chinese": "全听的",
+    "englishName": "The All-Hearing"
+  },
+  {
+    "index": "27",
+    "arabic": "البَصِيرُ",
+    "chinese": "全明的",
+    "englishName": "The All-Seeing"
+  },
+  {
+    "index": "28",
+    "arabic": "الحَكَمُ",
+    "chinese": "公断者",
+    "englishName": "The Judge"
+  },
+  {
+    "index": "29",
+    "arabic": "العَدْلُ",
+    "chinese": "公正的",
+    "englishName": "The Just"
+  },
+  {
+    "index": "30",
+    "arabic": "اللَّطِيفُ",
+    "chinese": "微妙的",
+    "englishName": "The Subtle"
+  },
+  {
+    "index": "31",
+    "arabic": "الخَبِيرُ",
+    "chinese": "彻知的",
+    "englishName": "The All-Aware"
+  },
+  {
+    "index": "32",
+    "arabic": "الحَلِيمُ",
+    "chinese": "宽容的",
+    "englishName": "The Forbearing"
+  },
+  {
+    "index": "33",
+    "arabic": "العَظِيمُ",
+    "chinese": "伟大的",
+    "englishName": "The Magnificent"
+  },
+  {
+    "index": "34",
+    "arabic": "الغَفُورُ",
+    "chinese": "至恕的",
+    "englishName": "The All-Forgiving"
+  },
+  {
+    "index": "35",
+    "arabic": "الشَّكُورُ",
+    "chinese": "善报的",
+    "englishName": "The Appreciative"
+  },
+  {
+    "index": "36",
+    "arabic": "العَلِيُّ",
+    "chinese": "至高无上的",
+    "englishName": "The Most High"
+  },
+  {
+    "index": "37",
+    "arabic": "الكَبِيرُ",
+    "chinese": "至大的",
+    "englishName": "The Greatest"
+  },
+  {
+    "index": "38",
+    "arabic": "الحَفِيظُ",
+    "chinese": "监护者",
+    "englishName": "The Preserver"
+  },
+  {
+    "index": "39",
+    "arabic": "المُقِيتُ",
+    "chinese": "维持者",
+    "englishName": "The Nourisher"
+  },
+  {
+    "index": "40",
+    "arabic": "الحَسِيبُ",
+    "chinese": "清算者",
+    "englishName": "The Reckoner"
+  },
+  {
+    "index": "41",
+    "arabic": "الجَلِيلُ",
+    "chinese": "尊贵的",
+    "englishName": "The Majestic"
+  },
+  {
+    "index": "42",
+    "arabic": "الكَرِيمُ",
+    "chinese": "慷慨的",
+    "englishName": "The Generous"
+  },
+  {
+    "index": "43",
+    "arabic": "الرَّقِيبُ",
+    "chinese": "监察者",
+    "englishName": "The Watchful"
+  },
+  {
+    "index": "44",
+    "arabic": "المُجِيبُ",
+    "chinese": "应答者",
+    "englishName": "The Responsive"
+  },
+  {
+    "index": "45",
+    "arabic": "الوَاسِعُ",
+    "chinese": "宽宏的",
+    "englishName": "The All-Encompassing"
+  },
+  {
+    "index": "46",
+    "arabic": "الحَكِيمُ",
+    "chinese": "至睿的",
+    "englishName": "The All-Wise"
+  },
+  {
+    "index": "47",
+    "arabic": "الوَدُودُ",
+    "chinese": "至爱的",
+    "englishName": "The Loving"
+  },
+  {
+    "index": "48",
+    "arabic": "المَجِيدُ",
+    "chinese": "光荣的",
+    "englishName": "The Glorious"
+  },
+  {
+    "index": "49",
+    "arabic": "البَاعِثُ",
+    "chinese": "复活者",
+    "englishName": "The Resurrector"
+  },
+  {
+    "index": "50",
+    "arabic": "الشَّهِيدُ",
+    "chinese": "见证者",
+    "englishName": "The Witness"
+  },
+  {
+    "index": "51",
+    "arabic": "الحَقُّ",
+    "chinese": "真理",
+    "englishName": "The Truth"
+  },
+  {
+    "index": "52",
+    "arabic": "الوَكِيلُ",
+    "chinese": "受托者",
+    "englishName": "The Trustee"
+  },
+  {
+    "index": "53",
+    "arabic": "القَوِيُّ",
+    "chinese": "全能的",
+    "englishName": "The Strong"
+  },
+  {
+    "index": "54",
+    "arabic": "المَتِينُ",
+    "chinese": "坚定的",
+    "englishName": "The Firm"
+  },
+  {
+    "index": "55",
+    "arabic": "الوَلِيُّ",
+    "chinese": "保护者",
+    "englishName": "The Protecting Friend"
+  },
+  {
+    "index": "56",
+    "arabic": "الحَمِيدُ",
+    "chinese": "受赞颂的",
+    "englishName": "The Praiseworthy"
+  },
+  {
+    "index": "57",
+    "arabic": "المُحْصِي",
+    "chinese": "统计者",
+    "englishName": "The Accounter"
+  },
+  {
+    "index": "58",
+    "arabic": "المُبْدِئُ",
+    "chinese": "创始者",
+    "englishName": "The Originator"
+  },
+  {
+    "index": "59",
+    "arabic": "المُعِيدُ",
+    "chinese": "复元者",
+    "englishName": "The Restorer"
+  },
+  {
+    "index": "60",
+    "arabic": "المُحْيِي",
+    "chinese": "赋予生命者",
+    "englishName": "The Giver of Life"
+  },
+  {
+    "index": "61",
+    "arabic": "المُمِيتُ",
+    "chinese": "使人死亡者",
+    "englishName": "The Taker of Life"
+  },
+  {
+    "index": "62",
+    "arabic": "الحَيُّ",
+    "chinese": "永生的",
+    "englishName": "The Ever-Living"
+  },
+  {
+    "index": "63",
+    "arabic": "القَيُّومُ",
+    "chinese": "自持的",
+    "englishName": "The Self-Subsisting"
+  },
+  {
+    "index": "64",
+    "arabic": "الوَاجِدُ",
+    "chinese": "富足的",
+    "englishName": "The Perceiver"
+  },
+  {
+    "index": "65",
+    "arabic": "المَاجِدُ",
+    "chinese": "尊贵的",
+    "englishName": "The Noble"
+  },
+  {
+    "index": "66",
+    "arabic": "الوَاحِدُ",
+    "chinese": "独一的",
+    "englishName": "The One"
+  },
+  {
+    "index": "67",
+    "arabic": "الأَحَدُ",
+    "chinese": "唯一的",
+    "englishName": "The Unique"
+  },
+  {
+    "index": "68",
+    "arabic": "الصَّمَدُ",
+    "chinese": "无求的",
+    "englishName": "The Eternal"
+  },
+  {
+    "index": "69",
+    "arabic": "القَادِرُ",
+    "chinese": "全能的",
+    "englishName": "The Able"
+  },
+  {
+    "index": "70",
+    "arabic": "المُقْتَدِرُ",
+    "chinese": "大能的",
+    "englishName": "The Powerful"
+  },
+  {
+    "index": "71",
+    "arabic": "المُقَدِّمُ",
+    "chinese": "擢升者",
+    "englishName": "The Expediter"
+  },
+  {
+    "index": "72",
+    "arabic": "المُؤَخِّرُ",
+    "chinese": "贬黜者",
+    "englishName": "The Delayer"
+  },
+  {
+    "index": "73",
+    "arabic": "الأَوَّلُ",
+    "chinese": "最初的",
+    "englishName": "The First"
+  },
+  {
+    "index": "74",
+    "arabic": "الآخِرُ",
+    "chinese": "最终的",
+    "englishName": "The Last"
+  },
+  {
+    "index": "75",
+    "arabic": "الظَّاهِرُ",
+    "chinese": "明显的",
+    "englishName": "The Manifest"
+  },
+  {
+    "index": "76",
+    "arabic": "البَاطِنُ",
+    "chinese": "隐藏的",
+    "englishName": "The Hidden"
+  },
+  {
+    "index": "77",
+    "arabic": "الوَالِي",
+    "chinese": "管理者",
+    "englishName": "The Governor"
+  },
+  {
+    "index": "78",
+    "arabic": "المُتَعَالِي",
+    "chinese": "至高无上的",
+    "englishName": "The Most Exalted"
+  },
+  {
+    "index": "79",
+    "arabic": "البَرُّ",
+    "chinese": "至善的",
+    "englishName": "The Source of Goodness"
+  },
+  {
+    "index": "80",
+    "arabic": "التَّوَّابُ",
+    "chinese": "准人忏悔的",
+    "englishName": "The Accepter of Repentance"
+  },
+  {
+    "index": "81",
+    "arabic": "المُنْتَقِمُ",
+    "chinese": "惩罚者",
+    "englishName": "The Avenger"
+  },
+  {
+    "index": "82",
+    "arabic": "العَفُوُّ",
+    "chinese": "至恕的",
+    "englishName": "The Pardoner"
+  },
+  {
+    "index": "83",
+    "arabic": "الرَّؤُوفُ",
+    "chinese": "至慈的",
+    "englishName": "The Kind"
+  },
+  {
+    "index": "84",
+    "arabic": "مَالِكُ المُلْكِ",
+    "chinese": "国权的主",
+    "englishName": "The Owner of Sovereignty"
+  },
+  {
+    "index": "85",
+    "arabic": "ذُو الجَلاَلِ وَالإِكْرَامِ",
+    "chinese": "尊严与慷慨的主",
+    "englishName": "The Possessor of Majesty and Bounty"
+  },
+  {
+    "index": "86",
+    "arabic": "المُقْسِطُ",
+    "chinese": "公道的",
+    "englishName": "The Equitable"
+  },
+  {
+    "index": "87",
+    "arabic": "الجَامِعُ",
+    "chinese": "集合者",
+    "englishName": "The Gatherer"
+  },
+  {
+    "index": "88",
+    "arabic": "الغَنِيُّ",
+    "chinese": "富足的",
+    "englishName": "The Rich"
+  },
+  {
+    "index": "89",
+    "arabic": "المُغْنِي",
+    "chinese": "使人富足者",
+    "englishName": "The Enricher"
+  },
+  {
+    "index": "90",
+    "arabic": "المَانِعُ",
+    "chinese": "阻止者",
+    "englishName": "The Withholder"
+  },
+  {
+    "index": "91",
+    "arabic": "الضَّارُّ",
+    "chinese": "降灾者",
+    "englishName": "The Afflicter"
+  },
+  {
+    "index": "92",
+    "arabic": "النَّافِعُ",
+    "chinese": "赐福者",
+    "englishName": "The Benefactor"
+  },
+  {
+    "index": "93",
+    "arabic": "النُّورُ",
+    "chinese": "光明",
+    "englishName": "The Light"
+  },
+  {
+    "index": "94",
+    "arabic": "الهادي",
+    "chinese": "引导者",
+    "englishName": "The Guide"
+  },
+  {
+    "index": "95",
+    "arabic": "البَدِيعُ",
+    "chinese": "创造者",
+    "englishName": "The Incomparable"
+  },
+  {
+    "index": "96",
+    "arabic": "البَاقِي",
+    "chinese": "永恒的",
+    "englishName": "The Everlasting"
+  },
+  {
+    "index": "97",
+    "arabic": "الوَارِثُ",
+    "chinese": "继承者",
+    "englishName": "The Inheritor"
+  },
+  {
+    "index": "98",
+    "arabic": "الرَّشِيدُ",
+    "chinese": "正道的",
+    "englishName": "The Rightly Guided"
+  },
+  {
+    "index": "99",
+    "arabic": "الصَّبُورُ",
+    "chinese": "坚忍的",
+    "englishName": "The Patient"
+  }
+]

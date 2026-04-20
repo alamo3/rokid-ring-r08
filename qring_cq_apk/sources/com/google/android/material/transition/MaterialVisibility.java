@@ -1,0 +1,111 @@
+package com.google.android.material.transition;
+
+import android.animation.Animator;
+import android.animation.AnimatorSet;
+import android.animation.TimeInterpolator;
+import android.content.Context;
+import android.view.View;
+import android.view.ViewGroup;
+import androidx.annotation.AttrRes;
+import androidx.annotation.NonNull;
+import androidx.annotation.Nullable;
+import androidx.transition.TransitionValues;
+import androidx.transition.Visibility;
+import com.google.android.material.animation.AnimationUtils;
+import com.google.android.material.animation.AnimatorSetCompat;
+import com.google.android.material.transition.VisibilityAnimatorProvider;
+import java.util.ArrayList;
+import java.util.Iterator;
+import java.util.List;
+
+/* JADX INFO: loaded from: classes2.dex */
+abstract class MaterialVisibility<P extends VisibilityAnimatorProvider> extends Visibility {
+    public final VisibilityAnimatorProvider L;
+    public VisibilityAnimatorProvider M;
+    public final List N = new ArrayList();
+
+    public MaterialVisibility(P p, @Nullable VisibilityAnimatorProvider visibilityAnimatorProvider) {
+        this.L = p;
+        this.M = visibilityAnimatorProvider;
+    }
+
+    private static void addAnimatorIfNeeded(List<Animator> list, @Nullable VisibilityAnimatorProvider visibilityAnimatorProvider, ViewGroup viewGroup, View view, boolean z) {
+        if (visibilityAnimatorProvider == null) {
+            return;
+        }
+        Animator animatorCreateAppear = z ? visibilityAnimatorProvider.createAppear(viewGroup, view) : visibilityAnimatorProvider.createDisappear(viewGroup, view);
+        if (animatorCreateAppear != null) {
+            list.add(animatorCreateAppear);
+        }
+    }
+
+    private Animator createAnimator(@NonNull ViewGroup viewGroup, @NonNull View view, boolean z) {
+        AnimatorSet animatorSet = new AnimatorSet();
+        ArrayList arrayList = new ArrayList();
+        addAnimatorIfNeeded(arrayList, this.L, viewGroup, view, z);
+        addAnimatorIfNeeded(arrayList, this.M, viewGroup, view, z);
+        Iterator it = this.N.iterator();
+        while (it.hasNext()) {
+            addAnimatorIfNeeded(arrayList, (VisibilityAnimatorProvider) it.next(), viewGroup, view, z);
+        }
+        maybeApplyThemeValues(viewGroup.getContext(), z);
+        AnimatorSetCompat.playTogether(animatorSet, arrayList);
+        return animatorSet;
+    }
+
+    private void maybeApplyThemeValues(@NonNull Context context, boolean z) {
+        TransitionUtils.maybeApplyThemeDuration(this, context, getDurationThemeAttrResId(z));
+        TransitionUtils.maybeApplyThemeInterpolator(this, context, getEasingThemeAttrResId(z), getDefaultEasingInterpolator(z));
+    }
+
+    public void addAdditionalAnimatorProvider(@NonNull VisibilityAnimatorProvider visibilityAnimatorProvider) {
+        this.N.add(visibilityAnimatorProvider);
+    }
+
+    public void clearAdditionalAnimatorProvider() {
+        this.N.clear();
+    }
+
+    @NonNull
+    public TimeInterpolator getDefaultEasingInterpolator(boolean z) {
+        return AnimationUtils.b;
+    }
+
+    @AttrRes
+    public int getDurationThemeAttrResId(boolean z) {
+        return 0;
+    }
+
+    @AttrRes
+    public int getEasingThemeAttrResId(boolean z) {
+        return 0;
+    }
+
+    @NonNull
+    public P getPrimaryAnimatorProvider() {
+        return (P) this.L;
+    }
+
+    @Nullable
+    public VisibilityAnimatorProvider getSecondaryAnimatorProvider() {
+        return this.M;
+    }
+
+    @Override // androidx.transition.Visibility
+    public Animator onAppear(ViewGroup viewGroup, View view, TransitionValues transitionValues, TransitionValues transitionValues2) {
+        return createAnimator(viewGroup, view, true);
+    }
+
+    @Override // androidx.transition.Visibility
+    public Animator onDisappear(ViewGroup viewGroup, View view, TransitionValues transitionValues, TransitionValues transitionValues2) {
+        return createAnimator(viewGroup, view, false);
+    }
+
+    public boolean removeAdditionalAnimatorProvider(@NonNull VisibilityAnimatorProvider visibilityAnimatorProvider) {
+        return this.N.remove(visibilityAnimatorProvider);
+    }
+
+    public void setSecondaryAnimatorProvider(@Nullable VisibilityAnimatorProvider visibilityAnimatorProvider) {
+        this.M = visibilityAnimatorProvider;
+    }
+}

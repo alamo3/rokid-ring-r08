@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:paddingLeft="@dimen/qc_dp_10"
+    android:paddingRight="@dimen/qc_dp_10"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+    <androidx.core.widget.NestedScrollView
+        android:layout_width="match_parent"
+        android:layout_height="match_parent">
+        <LinearLayout
+            android:orientation="vertical"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent">
+            <com.qcwireless.smart.ui.newy.kpswitch.widget.KPSwitchFSPanelFrameLayout
+                android:id="@+id/kps_1"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"/>
+            <com.qcwireless.smart.ui.newy.kpswitch.widget.KPSwitchPanelLinearLayout
+                android:id="@+id/kps_2"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"/>
+            <com.qcwireless.smart.ui.newy.kpswitch.widget.KPSwitchPanelRelativeLayout
+                android:id="@+id/kps_3"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"/>
+            <com.qcwireless.smart.ui.newy.kpswitch.widget.KPSwitchPanelFrameLayout
+                android:id="@+id/kps_4"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"/>
+            <com.qcwireless.smart.ui.newy.kpswitch.widget.KPSwitchRootFrameLayout
+                android:id="@+id/kps_5"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"/>
+        </LinearLayout>
+    </androidx.core.widget.NestedScrollView>
+</androidx.constraintlayout.widget.ConstraintLayout>

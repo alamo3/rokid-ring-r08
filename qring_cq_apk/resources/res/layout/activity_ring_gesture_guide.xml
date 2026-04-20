@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+    <include
+        android:id="@+id/titleBar"
+        layout="@layout/layout_title_bar"/>
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:background="@drawable/bg_rect_ffffff_corner_12"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_margin="@dimen/qc_dp_16"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/titleBar">
+        <TextView
+            android:textSize="@dimen/qc_sp_14"
+            android:textColor="@color/mine_common_1"
+            android:id="@+id/tv_1"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_margin="@dimen/qc_dp_10"
+            android:text="@string/ring_text_mine_28"
+            app:layout_constraintTop_toTopOf="parent"/>
+        <TextView
+            android:textSize="@dimen/qc_sp_14"
+            android:textColor="@color/mine_common_1"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_margin="@dimen/qc_dp_10"
+            android:text="@string/ring_text_mine_29"
+            app:layout_constraintTop_toBottomOf="@+id/tv_1"/>
+    </androidx.constraintlayout.widget.ConstraintLayout>
+</androidx.constraintlayout.widget.ConstraintLayout>

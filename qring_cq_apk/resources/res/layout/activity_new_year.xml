@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:paddingLeft="@dimen/qc_dp_10"
+    android:paddingRight="@dimen/qc_dp_10"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+    <androidx.core.widget.NestedScrollView
+        android:layout_width="match_parent"
+        android:layout_height="match_parent">
+        <LinearLayout
+            android:orientation="vertical"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent">
+            <com.qcwireless.smart.ui.mine.view.MixtureTextView
+                android:layout_width="match_parent"
+                android:layout_height="72dp"/>
+            <com.qcwireless.smart.ui.newy.link_builder.LinkConsumableTextView
+                android:layout_width="wrap_content"
+                android:layout_height="@dimen/qc_dp_80"/>
+            <com.qcwireless.smart.ui.newy.multiimage.view.SquaredImageView
+                android:layout_width="wrap_content"
+                android:layout_height="@dimen/qc_dp_12"/>
+            <com.qcwireless.smart.ui.newy.multiimage.view.SquareFrameLayout
+                android:layout_width="wrap_content"
+                android:layout_height="@dimen/qc_dp_12"/>
+            <com.qcwireless.smart.ui.newy.multiimage.SwitchButton
+                android:layout_width="wrap_content"
+                android:layout_height="@dimen/qc_dp_36"/>
+            <com.qcwireless.smart.ui.newy.circular.CircularProgressBar
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"/>
+            <androidx.swiperefreshlayout.widget.SwipeRefreshLayout
+                android:layout_width="match_parent"
+                android:layout_height="72dp"/>
+            <TextView
+                android:id="@+id/tv_open_"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"/>
+            <Button
+                android:id="@+id/btn_open_switch"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"/>
+        </LinearLayout>
+    </androidx.core.widget.NestedScrollView>
+</androidx.constraintlayout.widget.ConstraintLayout>

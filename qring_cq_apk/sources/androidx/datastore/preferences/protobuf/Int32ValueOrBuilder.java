@@ -1,0 +1,12 @@
+package androidx.datastore.preferences.protobuf;
+
+/* JADX INFO: loaded from: classes.dex */
+public interface Int32ValueOrBuilder extends MessageLiteOrBuilder {
+    @Override // androidx.datastore.preferences.protobuf.MessageLiteOrBuilder
+    /* synthetic */ MessageLite getDefaultInstanceForType();
+
+    int getValue();
+
+    @Override // androidx.datastore.preferences.protobuf.MessageLiteOrBuilder
+    /* synthetic */ boolean isInitialized();
+}
